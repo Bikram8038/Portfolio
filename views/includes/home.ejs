@@ -1,0 +1,158 @@
+<% layout("/layouts/boilarplate") %>
+<body>
+    <div id="home">
+        <nav>
+            <img src="images/logo1.png" class="logo">
+            <ul id="sidemenu">
+                <li><a href="home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Servies</a></li>
+                <li><a href="#portfolio">portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="container">
+           <div class="header-text">
+                <p>UI/UX Designer</p>
+                <h1>Hi, I'm<span> Bikram</span><br> pal from WB in India.</h1>
+           </div>
+        </div>
+    </div>
+<!-- -------------------------------about-------------------------->
+    <div id="about">
+        <div class="containt">
+            <div class="row">
+                <div class="about-colm-1">
+                    <img src="images/my.jpg">
+
+                </div>
+                <div class="about-colm-2">
+                    <h1 id="sub-title">about me</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae, sapiente deserunt qui est accusamus, culpa corrupti, voluptas exercitationem ad nemo nulla repellat ea voluptatem reiciendis. Ipsa tempora dolorem saepe aliquam!</p>
+                    <div class="tab-title">
+                        <div class="tab-links active-link" onclick="opentab('skill')">Skills</div>
+                        <div class="tab-links" onclick="opentab('experience')">Experience</div>
+                        <div class="tab-links" onclick="opentab('education')">Education</div>
+                    </div>
+                    <div class="tab-contents active-tab" id="skill">
+                        <ul>
+                            <li><span>UI/UX</span><br>Designings web interfaces</li>
+                            <li><span>WEB Developer</span><br>Web app developments</li>
+                            <li><span>App developer</span><br>building android/ios apps</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2024 current</span><br>UI/UX training at BIT in kolkata.</li>
+                            <li><span>2023-2023</span><br>Team lead at startApp LLC.</li>
+                            <li><span>2023-2023</span><br>UI/UX Design executive at digital coin ltd.</li>
+                            <li><span>2023-2023</span><br>internship at ekart ecommerse</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2023</span><br>admission in Bengak institute of Technology</li>
+                            <li><span>2022</span><br>pass out Higher Secondary(HS) with 82.60%  in Chaltia Sreeguru Pathsala High School</li>
+                            <li><span>2020</span><br>Secondary(10th) with 81.02% in Kamnagar Kazipara High School</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- --------------------Services------------------------------- -->
+    <div id="services">
+        <div class="container">
+            <div class="sub-title">My Services</div>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit sequi natus aperiam reiciendis odit, tenetur ex debitis cumque suscipit, nisi eligendi! Consectetur laboriosam quidem pariatur optio eius molestiae voluptatum quasi.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop-simple"></i>
+                    <h2>UI/Ux Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit sequi natus aperiam reiciendis odit, tenetur ex debitis cumque suscipit, nisi eligendi! Consectetur laboriosam quidem pariatur optio eius molestiae voluptatum quasi.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>App Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit sequi natus aperiam reiciendis odit, tenetur ex debitis cumque suscipit, nisi eligendi! Consectetur laboriosam quidem pariatur optio eius molestiae voluptatum quasi.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- -------------portfolio----------------------------------------------- -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Works</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work1.webp">
+                    <div class="layer">
+                        <h3>Social Media App</h3>
+                        <p>The app connects you to the talented people around the world. Download it from playstore</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work2.webp">
+                    <div class="layer">
+                        <h3>Music App</h3>
+                        <p>The app connects you to the talented people around the world. Download it from playstore</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work3.webp">
+                    <div class="layer">
+                        <h3>Online shopping App</h3>
+                        <p>The app connects you to the talented people around the world. Download it from playstore</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+<!-- --------------------Contact------------------------------- -->
+ <div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i> bikram8038@gmail.com</p>
+                <p><i class="fa-solid fa-square-phone"></i> 7319378038</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/bikram.pal.332" target="main"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/bikram_pal_072/" target="main"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/bikram-pal-bb82ba29a/" target="main"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://x.com/bikram_pal45518" target="main"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+                <a href="images/cv.jpg" class="btn btn2" download >Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your message"></textarea>
+                    <button type="submit" class="btn btn2">submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright @ bikram.</p>
+    </div>
+ </div>
+<script src="/js/about.js"></script>
+<script src="/js/menu.js"></script>
+<script src="/js/data.js"></script> 
+</body>
